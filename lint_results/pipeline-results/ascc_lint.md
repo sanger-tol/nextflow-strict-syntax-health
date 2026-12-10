@@ -1,8 +1,8 @@
 # Nextflow lint results
 
-- Generated: 2026-11-05T00:06:49.109337751Z
-- Nextflow version: 26.10.3
-- Summary: 57 warnings
+- Generated: 2026-12-10T00:06:42.659229203Z
+- Nextflow version: 26.11.0-edge
+- Summary: 49 warnings
 
 ## :warning: Warnings
 
@@ -11,13 +11,6 @@
   ```nextflow
       def Map RUN_ALLOWED_MODES = [
               ^^^^^^^^^^^^^^^^^
-  ```
-
-- Warning: `functions/local/run_param_validator.nf:172:26`: Implicit closure parameter is deprecated, declare an explicit parameter instead
-
-  ```nextflow
-  ${errors.collect { " - ${it}" }.join('\n')}
-                           ^^
   ```
 
 - Warning: `modules/local/ascc/merge_tables/main.nf:21:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
@@ -167,7 +160,7 @@
       ^^^^
   ```
 
-- Warning: `modules/nf-core/coverm/contig/main.nf:20:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/nf-core/coverm/contig/main.nf:25:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:
@@ -349,58 +342,9 @@
       ^^^^^^^^^^^
   ```
 
-- Warning: `subworkflows/local/generate_html_report/main.nf:20:5`: Parameter was not used -- prefix with `_` to suppress warning
-
-  ```nextflow
-      params_file                // channel: [ params_file ]
-      ^^^^^^^^^^^
-  ```
-
 - Warning: `subworkflows/local/organellar_blast/main.nf:34:25`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
           .unique { meta, file -> meta.id }
-                          ^^^^
-  ```
-
-- Warning: `subworkflows/local/organellar_blast/main.nf:53:16`: Parameter was not used -- prefix with `_` to suppress warning
-
-  ```nextflow
-          .map { og, meta, ref, db -> [meta, ref, db] }
-                 ^^
-  ```
-
-- Warning: `workflows/ascc.nf:56:5`: Parameter was not used -- prefix with `_` to suppress warning
-
-  ```nextflow
-      samtools_dict           // samtools dictionary
-      ^^^^^^^^^^^^^
-  ```
-
-- Warning: `workflows/ascc.nf:98:5`: Variable was declared but not used
-
-  ```nextflow
-      ch_assembly_type_lookup = genomic_genomes
-      ^^^^^^^^^^^^^^^^^^^^^^^
-  ```
-
-- Warning: `workflows/ascc.nf:134:23`: Parameter was not used -- prefix with `_` to suppress warning
-
-  ```nextflow
-          .map { _meta, file, stats ->
-                        ^^^^
-  ```
-
-- Warning: `workflows/ascc.nf:309:25`: Parameter was not used -- prefix with `_` to suppress warning
-
-  ```nextflow
-          .branch { meta, file ->
-                          ^^^^
-  ```
-
-- Warning: `workflows/ascc.nf:315:25`: Parameter was not used -- prefix with `_` to suppress warning
-
-  ```nextflow
-          .branch { meta, file ->
                           ^^^^
   ```

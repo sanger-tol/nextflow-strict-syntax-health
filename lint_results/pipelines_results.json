@@ -2,9 +2,9 @@
   "ascc": {
     "full_name": "sanger-tol/ascc",
     "html_url": "https://github.com/sanger-tol/ascc",
-    "commit": "24296d695052dfd64ead41dfe18b698ab41c573f",
+    "commit": "4b7b4de10dfb7ccf24e393db60fddbd82a2501c7",
     "errors": 0,
-    "warnings": 57,
+    "warnings": 49,
     "parse_error": false,
     "prints_help": true,
     "has_versions_mix": true
