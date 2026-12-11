@@ -2,7 +2,7 @@
   "ascc": {
     "full_name": "sanger-tol/ascc",
     "html_url": "https://github.com/sanger-tol/ascc",
-    "commit": "4b7b4de10dfb7ccf24e393db60fddbd82a2501c7",
+    "commit": "0d92e3f56d23a2c8921fdf5db429d1a2d08809cb",
     "errors": 0,
     "warnings": 49,
     "parse_error": false,
@@ -62,7 +62,7 @@
   "genomeassembly": {
     "full_name": "sanger-tol/genomeassembly",
     "html_url": "https://github.com/sanger-tol/genomeassembly",
-    "commit": "8afa9c222fbc4843e14dbaa0e6299b382358356a",
+    "commit": "e33fa65575a60081ab865d4cfc80dd096f4ead03",
     "errors": 0,
     "warnings": 63,
     "parse_error": false,
