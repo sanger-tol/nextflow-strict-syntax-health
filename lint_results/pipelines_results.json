@@ -62,7 +62,7 @@
   "genomeassembly": {
     "full_name": "sanger-tol/genomeassembly",
     "html_url": "https://github.com/sanger-tol/genomeassembly",
-    "commit": "44dca41b4a19f74f2ace30139ff6272067fda0ae",
+    "commit": "52b8142d4fcabae9122a51fe24323ecaf55a3528",
     "errors": 0,
     "warnings": 63,
     "parse_error": false,
