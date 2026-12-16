@@ -1,5 +1,5 @@
 {
-  "_repo_commit": "1c35a51c0c76b1a6af418ee4c61d9925270e0640",
+  "_repo_commit": "620b5e4cb7b350825cfc6499c9f941e7486e6ba6",
   "ancestral_annotation": {
     "html_url": "https://github.com/sanger-tol/nf-core-modules/tree/main/subworkflows/sanger-tol/ancestral_annotation",
     "errors": 0,
@@ -32,6 +32,12 @@
   },
   "cram_map_long_reads": {
     "html_url": "https://github.com/sanger-tol/nf-core-modules/tree/main/subworkflows/sanger-tol/cram_map_long_reads",
+    "errors": 0,
+    "warnings": 0,
+    "parse_error": false
+  },
+  "cram_mappingprep": {
+    "html_url": "https://github.com/sanger-tol/nf-core-modules/tree/main/subworkflows/sanger-tol/cram_mappingprep",
     "errors": 0,
     "warnings": 0,
     "parse_error": false

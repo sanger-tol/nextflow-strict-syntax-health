@@ -32,7 +32,7 @@
   "curationpretext": {
     "full_name": "sanger-tol/curationpretext",
     "html_url": "https://github.com/sanger-tol/curationpretext",
-    "commit": "7d285752b3e59dc894491096a53af4c12b321bb6",
+    "commit": "054222de09f0136a5ada27e464ff2436b76d14a4",
     "errors": 0,
     "warnings": 67,
     "parse_error": false,
@@ -62,7 +62,7 @@
   "genomeassembly": {
     "full_name": "sanger-tol/genomeassembly",
     "html_url": "https://github.com/sanger-tol/genomeassembly",
-    "commit": "52b8142d4fcabae9122a51fe24323ecaf55a3528",
+    "commit": "f9a9875c516eb341eaa1dce3e5439a2d97daa611",
     "errors": 0,
     "warnings": 63,
     "parse_error": false,
@@ -162,7 +162,7 @@
   "treeval": {
     "full_name": "sanger-tol/treeval",
     "html_url": "https://github.com/sanger-tol/treeval",
-    "commit": "40aaa04cf4eea398c445b98e768bfec1e53d390e",
+    "commit": "394d06b9eaaf6a85133cee2adf9e6ae69c747ea2",
     "errors": 0,
     "warnings": 67,
     "parse_error": false,

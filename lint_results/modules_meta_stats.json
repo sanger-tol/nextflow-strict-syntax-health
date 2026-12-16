@@ -1,9 +1,9 @@
 {
-  "total": 76,
+  "total": 77,
   "with_topic_versions": 48,
   "without_topic_versions": 0,
   "subworkflow_with_versions": 0,
-  "subworkflow_without_versions": 28,
+  "subworkflow_without_versions": 29,
   "details": [
     {
       "name": "ancestral_extract",
@@ -374,6 +374,12 @@
     {
       "name": "cram_map_long_reads",
       "html_url": "https://github.com/sanger-tol/nf-core-modules/blob/main/subworkflows/sanger-tol/cram_map_long_reads/main.nf",
+      "has_versions": false,
+      "type": "subworkflow"
+    },
+    {
+      "name": "cram_mappingprep",
+      "html_url": "https://github.com/sanger-tol/nf-core-modules/blob/main/subworkflows/sanger-tol/cram_mappingprep/main.nf",
       "has_versions": false,
       "type": "subworkflow"
     },

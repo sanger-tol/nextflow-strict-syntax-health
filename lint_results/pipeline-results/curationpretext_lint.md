@@ -1,7 +1,7 @@
 # Nextflow lint results
 
-- Generated: 2026-11-19T00:06:00.616300594Z
-- Nextflow version: 26.11.0-edge
+- Generated: 2026-12-16T00:07:09.379234993Z
+- Nextflow version: 26.12.0-edge
 - Summary: 67 warnings
 
 ## :warning: Warnings
@@ -468,7 +468,7 @@
       ^^^^^^^^^^^
   ```
 
-- Warning: `workflows/curationpretext.nf:320:9`: Variable was declared but not used
+- Warning: `workflows/curationpretext.nf:327:9`: Variable was declared but not used
 
   ```nextflow
       def ch_collated_versions = softwareVersionsToYAML(ch_versions.mix(topic_versions.versions_file))
