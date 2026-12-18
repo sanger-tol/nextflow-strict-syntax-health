@@ -3,7 +3,8 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
 
  N E X T F L O W   ~  version 26.12.0-edge
 
-Launching `./main.nf` [reverent_mcnulty] revision: 4b20a47f12
+Downloading plugin nf-schema@2.7.3
+Launching `./main.nf` [determined_kimura] revision: 7ad19ffd09
 
 
 ------------------------------------------------------
@@ -53,8 +54,6 @@ run.
   --polishing_n_chunks_bed              [integer] Number of chunks to split assembly into for polishing. [default: 100] 
 
 Hi-C mapping and scaffolding options
-  --hic_aligner                         [string]  Which aligner to use to align Hi-C reads to the reference  (accepted: bwamem2, minimap2) 
-[default: bwamem2]  
   --hic_mapping_cram_chunk_size         [integer] Number of CRAM slices to include per CRAM file per mapping chunk. Lower values mean more Hi-C 
 mapping jobs are spawned, but each should have a lower run time. [default: 10000]  
   --hic_mapping_minq                    [integer] Minimum MapQ score for a Hi-C read to be retained for scaffolding. [default: 10] 

@@ -1,8 +1,8 @@
 # Nextflow lint results
 
-- Generated: 2026-12-16T00:07:47.016308799Z
+- Generated: 2026-12-18T00:07:11.596874485Z
 - Nextflow version: 26.12.0-edge
-- Summary: 67 warnings
+- Summary: 69 warnings
 
 ## :warning: Warnings
 
@@ -452,6 +452,20 @@
   ```nextflow
       when:
       ^^^^
+  ```
+
+- Warning: `subworkflows/local/hic_mapping/main.nf:41:5`: Parameter was not used -- prefix with `_` to suppress warning
+
+  ```nextflow
+      val_workflow_setting // string: Run mode (FULL, RAPID, RAPID_TOL, etc.)
+      ^^^^^^^^^^^^^^^^^^^^
+  ```
+
+- Warning: `subworkflows/local/hic_mapping/main.nf:43:5`: Parameter was not used -- prefix with `_` to suppress warning
+
+  ```nextflow
+      val_run_juicer // boolean: Generate .hic file using Juicer
+      ^^^^^^^^^^^^^^
   ```
 
 - Warning: `subworkflows/nf-core/fasta_clean_faidx/main.nf:91:32`: Parameter was not used -- prefix with `_` to suppress warning

@@ -1,9 +1,9 @@
 $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
 
 
- N E X T F L O W   ~  version 26.11.0-edge
+ N E X T F L O W   ~  version 26.12.0-edge
 
-Launching `./main.nf` [maniac_woese] revision: 1179819510
+Launching `./main.nf` [extravagant_borg] revision: 1179819510
 
 
 ------------------------------------------------------
@@ -41,6 +41,8 @@ are 'bacteria', 'archaea', 'prokarya', 'eukarya', 'organelle' or 'unknown'.
 automatically.  
   --genomad_splits                    [integer] The number of chunks to split the Genomad database into when running searches. Increasing this value 
 decreases memory usage at the expense of runtime. [default: 1]  
+  --ncrna_chunk_size                  [string]  Chunk size to split a metagenome assembly into for ncRNA search. Can be a raw number of bases, or 
+use standard prefixes such as "K", "M", and "G". [default: 500M]  
 
 Read mapping options
   --long_read_mapping_reads_per_chunk [integer] When mapping long reads, how many long reads to map to the assembly in a single chunk. [default: 

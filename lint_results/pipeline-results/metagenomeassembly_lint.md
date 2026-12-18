@@ -1,8 +1,8 @@
 # Nextflow lint results
 
-- Generated: 2026-11-20T00:06:47.408862706Z
-- Nextflow version: 26.11.0-edge
-- Summary: 62 warnings
+- Generated: 2026-12-18T00:06:53.838918952Z
+- Nextflow version: 26.12.0-edge
+- Summary: 61 warnings
 
 ## :warning: Warnings
 
@@ -104,18 +104,11 @@
       ^^^^
   ```
 
-- Warning: `modules/nf-core/binette/main.nf:21:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/nf-core/binette/main.nf:24:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:
       ^^^^
-  ```
-
-- Warning: `modules/nf-core/binette/main.nf:59:9`: Variable was declared but not used
-
-  ```nextflow
-      def args = task.ext.args ?: ''
-          ^^^^
   ```
 
 - Warning: `modules/nf-core/bwamem2/index/main.nf:19:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
@@ -139,7 +132,7 @@
       ^^^^
   ```
 
-- Warning: `modules/nf-core/comebin/runcomebin/main.nf:28:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/nf-core/comebinllmopt/comebinllmopt/main.nf:28:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:

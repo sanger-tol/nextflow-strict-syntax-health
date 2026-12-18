@@ -62,7 +62,7 @@
   "genomeassembly": {
     "full_name": "sanger-tol/genomeassembly",
     "html_url": "https://github.com/sanger-tol/genomeassembly",
-    "commit": "f9a9875c516eb341eaa1dce3e5439a2d97daa611",
+    "commit": "31b6e87b80cf67a9a878946d3301c2a4655584b7",
     "errors": 0,
     "warnings": 63,
     "parse_error": false,
@@ -102,9 +102,9 @@
   "metagenomeassembly": {
     "full_name": "sanger-tol/metagenomeassembly",
     "html_url": "https://github.com/sanger-tol/metagenomeassembly",
-    "commit": "97f4c4a19c7b0e936c365f103ed85df1359c4732",
+    "commit": "7122a272c54b470e509a8827a964d1a11556c0c0",
     "errors": 0,
-    "warnings": 62,
+    "warnings": 61,
     "parse_error": false,
     "prints_help": true,
     "has_versions_mix": false
@@ -162,9 +162,9 @@
   "treeval": {
     "full_name": "sanger-tol/treeval",
     "html_url": "https://github.com/sanger-tol/treeval",
-    "commit": "394d06b9eaaf6a85133cee2adf9e6ae69c747ea2",
+    "commit": "9ccda6a8c2ac3aec16ca49791ad7182c0ada819f",
     "errors": 0,
-    "warnings": 67,
+    "warnings": 69,
     "parse_error": false,
     "prints_help": true,
     "has_versions_mix": true
