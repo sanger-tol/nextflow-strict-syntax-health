@@ -1,6 +1,6 @@
 # Nextflow lint results
 
-- Generated: 2026-12-18T00:06:32.527974773Z
+- Generated: 2026-12-19T00:06:24.905091825Z
 - Nextflow version: 26.12.0-edge
 - Summary: 63 warnings
 
@@ -153,7 +153,7 @@
       ^^^^
   ```
 
-- Warning: `modules/nf-core/merquryfk/hapmaker/main.nf:25:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/nf-core/merquryfk/hapmaker/main.nf:27:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:

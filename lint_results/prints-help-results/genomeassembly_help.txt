@@ -4,7 +4,7 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
  N E X T F L O W   ~  version 26.12.0-edge
 
 Downloading plugin nf-schema@2.7.3
-Launching `./main.nf` [determined_kimura] revision: 7ad19ffd09
+Launching `./main.nf` [astonishing_church] revision: 7ad19ffd09
 
 
 ------------------------------------------------------
@@ -51,7 +51,7 @@ https://lh3.github.io/minimap2/minimap2.html for a full list. [default: map-ont]
 Polishing options
   --polishing_longranger_container_path [string]  Path to a container with longranger to use for the longranger processes. Required for polishing to 
 run.  
-  --polishing_n_chunks_bed              [integer] Number of chunks to split assembly into for polishing. [default: 100] 
+  --polishing_n_chunks_bed              [integer] Number of sequences per chunk to split assembly into for polishing. [default: 100] 
 
 Hi-C mapping and scaffolding options
   --hic_mapping_cram_chunk_size         [integer] Number of CRAM slices to include per CRAM file per mapping chunk. Lower values mean more Hi-C 
