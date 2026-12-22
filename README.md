@@ -12,7 +12,7 @@ The goal is for all sanger-tol pipelines to run without errors using strict synt
 > See the [nf-core blog post](https://nf-co.re/blog/2025/nextflow_syntax_nf-core_roadmap) for details on the migration timeline.
 > **Fixing all errors from `nextflow lint` will be a requirement by early spring 2026.**
 
-- **Last updated:** 2026-12-21 00:04:14 UTC
+- **Last updated:** 2026-12-22 00:07:34 UTC
 - **Nextflow version:** 26.12.0-edge
 
 ## Pipelines
